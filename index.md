@@ -7,9 +7,9 @@
 * [Etsy - OneHomeCrafts](https://onehomecrafts.com/)
 
 ## This Site
-maintained in this [project](https://github.com/ronreynolds/ronreynolds.github.io), this site uses the 
+maintained in this [project](https://github.com/ronreynolds/ronreynolds.github.io) and deployed via [github-pages](https://github.com/ronreynolds/ronreynolds.github.io/deployments/github-pages), this site uses the 
 [GitHub Pages](https://docs.github.com/en/pages) feature, which includes [Jekyll](https://jekyllrb.com/) to convert 
-[markdown](https://github.github.com/gfm/) pages into HTML (note, the file is `foo.md` but the url is `foo.html`).  
+[markdown](https://github.github.com/gfm/) pages into HTML.  *note, the file is `foo.md` but the url is `foo.html`*.
 
 * [Themes](jekyll-themese.html)
 
