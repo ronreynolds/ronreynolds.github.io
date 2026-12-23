@@ -1,4 +1,3 @@
-# Ron Reynolds' GitHub Site
 
 ## About Me :)
 * [GitHub](https://github.com/ronreynolds)
