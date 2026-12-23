@@ -8,3 +8,5 @@ kramdown:
   math_engine: mathjax
   syntax_highlighter: rouge
 theme: minima
+titles_from_headings:
+  strip_title: true
