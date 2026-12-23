@@ -7,17 +7,25 @@
 * [Etsy - OneHomeCrafts](https://onehomecrafts.com/)
 
 ## This Site
-built via this [project](https://github.com/ronreynolds/ronreynolds.github.io) this site uses the 
+maintained in this [project](https://github.com/ronreynolds/ronreynolds.github.io), this site uses the 
 [GitHub Pages](https://docs.github.com/en/pages) feature, which includes [Jekyll](https://jekyllrb.com/) to convert 
-[markdown](https://github.github.com/gfm/) pages into HTML.  
+[markdown](https://github.github.com/gfm/) pages into HTML (note, the file is `foo.md` but the url is `foo.html`).  
+
 only discovered this feature yesterday (2026-12-22) so still a lot to learn. :)
-eventually i'll point [ronreynolds.com](https://ronreynolds.com) here tho weening off 
+eventually i'll point [ronreynolds.com](https://ronreynolds.com) here tho weening off NameCheap will be tough since they also 
+host other sites of mine and the DNS bits.
 
 ## My Wikis
 * [WoodDB](https://github.com/ronreynolds/wooddb/wiki)
 * [Smartsheet OpenAPI](https://github.com/ronreynolds/smartsheet-openapi/wiki)
 * [Class Projects (for fun)](https://github.com/ronreynolds/class-projects/wiki)
-* ...
+* [Wood-Working](https://github.com/ronreynolds/woodworking/wiki)
+
+***note about wikis**: you can create a wiki-specific project to keep things clean and separate by naming the repo "<project>.wiki";
+e.g., the WoodDB wiki below is actually from a separate (virtual?) repo called `wooddb.wiki`.  all files must be in the top-level
+directory but it definitely helps keep the [real project](https://github.com/ronreynolds/wooddb) focused on the code (tho it still
+ends to collect document bits; just can't help myself!)*
+
 
 ## Software Projects
 * [Gathering Wood Info](https://github.com/ronreynolds/wooddb)
