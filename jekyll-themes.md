@@ -16,7 +16,7 @@ in order to customize the rendering of your github.io page these are the standar
 * [Midnight](https://github.com/pages-themes/midnight) 
   * [Example](https://pages-themes.github.io/midnight/)
 * [Minima](https://github.com/jekyll/minima) 
-  * [Example](https://pages-themes.github.io/minima/)
+  * [Example](https://jekyll.github.io/minima/)
 * [Minimal](https://github.com/pages-themes/minimal) 
   * [Example](https://pages-themes.github.io/minimal/)
 * [Modernist](https://github.com/pages-themes/modernist) 
